@@ -1,8 +1,6 @@
 // Adaptador para Vercel: reemplaza "@app/sdk" interno de Meta AI
-// Cubre lo que piden App.tsx (createClient) y api.ts (defineApi, mutation, query)
 export type SupabaseClient = any;
 
-// SdkRequestError debe ser VALOR, no solo type, porque App.tsx lo importa sin "type"
 export class SdkRequestError extends Error {
   code?: string;
   constructor(message?: string, code?: string) {
@@ -52,10 +50,38 @@ export function defineApi(procedures: Record<string, any>): any {
     const v = procedures[key];
     api[key] = async (...args: any[]) => {
       try {
-        if (typeof v === 'function') return await v(...args);
-        if (v && typeof v.handler === 'function') return await v.handler(...args);
-        return null;
-      } catch { return null; }
+        if (typeof v === 'function') {
+          const res = await v(...args);
+          // Si el handler devuelve null, devolver lista vacia para no romper .map
+          if (res === null || res === undefined) {
+            const empty: any = [];
+            empty.data = [];
+            empty.error = null;
+            return empty;
+          }
+          return res;
+        }
+        if (v && typeof v.handler === 'function') {
+          const res = await v.handler(...args);
+          if (res === null || res === undefined) {
+            const empty: any = [];
+            empty.data = [];
+            empty.error = null;
+            return empty;
+          }
+          return res;
+        }
+        // Por defecto: lista vacia que tambien funciona como { data: [] }
+        const empty: any = [];
+        empty.data = [];
+        empty.error = null;
+        return empty;
+      } catch {
+        const empty: any = [];
+        empty.data = [];
+        empty.error = null;
+        return empty;
+      }
     };
   }
   return api;
