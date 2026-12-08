@@ -1,0 +1,810 @@
+[
+  {
+    "path": "App.tsx",
+    "file": {
+      "file_name": "/mnt/data/src/App.tsx",
+      "storage_handle": "",
+      "storage_type": "BASE64"
+    }
+  },
+  {
+    "path": "api.ts",
+    "file": {
+      "file_name": "/mnt/data/src/api.ts",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "index.css",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/index.css",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "migrations/0001_create_tickets.sql",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/migrations/0001_create_tickets.sql",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "migrations/0002_add_reports_surveys_users.sql",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/migrations/0002_add_reports_surveys_users.sql",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "migrations/0003_add_equipment_specialty.sql",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/migrations/0003_add_equipment_specialty.sql",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "migrations/0004_create_comments_history_maintenance.sql",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/migrations/0004_create_comments_history_maintenance.sql",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "migrations/0005_add_admin_settings.sql",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/migrations/0005_add_admin_settings.sql",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "migrations/0006_create_notifications.sql",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/migrations/0006_create_notifications.sql",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "migrations/0007_create_faq_votes.sql",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/migrations/0007_create_faq_votes.sql",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "migrations/0008_create_kpi_goals.sql",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/migrations/0008_create_kpi_goals.sql",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "migrations/0009_create_audit_backups.sql",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/migrations/0009_create_audit_backups.sql",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "migrations/0010_create_theme_preference.sql",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/migrations/0010_create_theme_preference.sql",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "migrations/0011_create_enterprise_modules.sql",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/migrations/0011_create_enterprise_modules.sql",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "migrations/0012_create_suppliers_licenses_knowledge.sql",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/migrations/0012_create_suppliers_licenses_knowledge.sql",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "server.ts",
+    "file": {
+      "file_name": "/mnt/data/src/server.ts",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  },
+  {
+    "path": "shared.ts",
+    "file": {
+      "file_name": "/mnt/data/.krabby/agentic_web_artifacts/agentic_artifact_358538817697/3809359b115a/shared.ts",
+      "storage_handle": "",
+      "storage_type": "BASE64",
+      "source_identifiers": [
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-p-2629e2a97031b41c321f09916c8b3e3a339110aecb43b697/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-3c7b93cc4581b311dfa9ebc72d61b8ea42cbc2d0d8cf7f20/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-91207877f64a49034806deca334c58023ea992403664fa74/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-d9a2b12a9446aa0d861402cddbe634b29efc838a3971b3a6/actions"
+        },
+        {
+          "type": "url",
+          "value": "https://www.h.metaaiusercontent.com/app/maiwa-pf-dd96c41bfbbdcdfae603fe82183d306b908018a2aff6b113/actions"
+        }
+      ],
+      "source_tools": [
+        "app_e8db5b749f94.createUser",
+        "app_e8db5b749f94.getKpiGoal",
+        "app_e8db5b749f94.getSettings",
+        "app_e8db5b749f94.listBackupAudit",
+        "app_e8db5b749f94.listEquipmentMaintenance",
+        "app_e8db5b749f94.listSurveysFaqVotes",
+        "app_e8db5b749f94.listTicketComments",
+        "app_e8db5b749f94.listTicketHistory",
+        "app_e8db5b749f94.listTickets",
+        "app_e8db5b749f94.listUsersDepartments",
+        "app_e8db5b749f94.syncSlaNotifications",
+        "app_e8db5b749f94.upsertUser",
+        "container.build_react_artifact",
+        "container.create",
+        "container.create_web_artifact_agent_stateful",
+        "container.edit_file",
+        "container.validate_react_artifact",
+        "container.view"
+      ]
+    }
+  }
+]
