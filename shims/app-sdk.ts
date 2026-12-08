@@ -1,7 +1,16 @@
 // Adaptador para Vercel: reemplaza "@app/sdk" interno de Meta AI
 // Cubre lo que piden App.tsx (createClient) y api.ts (defineApi, mutation, query)
 export type SupabaseClient = any;
-export type SdkRequestError = any;
+
+// SdkRequestError debe ser VALOR, no solo type, porque App.tsx lo importa sin "type"
+export class SdkRequestError extends Error {
+  code?: string;
+  constructor(message?: string, code?: string) {
+    super(message);
+    this.name = 'SdkRequestError';
+    this.code = code;
+  }
+}
 
 function makeTable(table: string) {
   const key = 'hd_' + table;
@@ -34,7 +43,6 @@ export function createClient(_api?: any): any {
   return client;
 }
 
-// --- Lo que pide api.ts ---
 export function query(def: any) { return def; }
 export function mutation(def: any) { return def; }
 
